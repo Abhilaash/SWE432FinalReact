@@ -1,7 +1,7 @@
 import React, { Component } from "react";
 import { Paper, Button } from '@material-ui/core';
 
-const publicURL = 'https://swe432-assign8servlet.herokuapp.com';
+const publicURL = 'https://swe432finaltomcat.herokuapp.com';
 var bestPizza = null;
 var serviceSpeedManhattan = null;
 var serviceSpeedBlaze = null;
@@ -79,13 +79,12 @@ class App extends Component {
     return (
       <div id = "container">
         <div>
-          <h2>Abhilaash Velamati and Edwin Ahn</h2>
+          <h2>Abhilaash Velamati</h2>
           <h3> Assignment 8 </h3>
         </div>
         <div>
     			<p>
-            Assignment 8 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Abhilaash also worked on the tomcat servlet to read the data Edwin was saving to an xml file. Github Repos: <a href="https://github.com/Abhilaash/assignment8React"> Front end </a> and <a href="https://github.com/Abhilaash/assignment8Servlet"> Back end (the echo file)</a>
-            The <a href = "https://swe432-assign8servlet.herokuapp.com/xmlData">persistance data webpage</a>. This shows the aggregate data and all of the data inputted so far. The project will also ignore any reviews that have certain bad words in them.
+
           </p>
     			<p>
     			Please fill out the following survey to the best of your ability and answer all of the questions.
